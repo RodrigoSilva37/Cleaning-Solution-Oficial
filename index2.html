@@ -1,0 +1,18 @@
+// --- LOGICA DE LOGIN PERSONALIZADA ---
+        function login() {
+            const u = document.getElementById('user').value;
+            const p = document.getElementById('pass').value;
+            
+            // Suas novas credenciais
+            const emailValido = "rodrigosilvatrinta@gmail.com";
+            const senhaValida = "fielzo13";
+
+            if(u === emailValido && p === senhaValida) {
+                document.getElementById('login-screen').classList.add('hidden');
+                document.getElementById('main-content').classList.remove('hidden');
+                inicializarGrafico();
+                renderAll();
+            } else { 
+                alert('E-mail ou senha incorretos! Verifique os dados.'); 
+            }
+        }
